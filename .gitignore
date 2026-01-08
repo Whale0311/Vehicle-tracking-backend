@@ -1,0 +1,13 @@
+# Bỏ qua thư viện nặng
+node_modules/
+
+# environment
+.env
+
+# Bỏ qua các file log hệ thống
+npm-debug.log
+logs/
+*.log
+
+# Bỏ qua file hệ điều hành sinh ra
+.DS_Store
