@@ -14,7 +14,7 @@
 ## 🛠️ Công nghệ sử dụng
 
 * **Runtime:** Node.js
-* **Framework:** Express.js (Dự kiến)
+* **Framework:** Express.js
 * **Database:** PostgreSQL
 * **IoT/Real-time:** MQTT Protocol
 
